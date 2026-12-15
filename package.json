@@ -1,0 +1,19 @@
+{
+  "name": "mtrx-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "mtrx": "^0.1.6"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^11.8.0"
+  }
+}
